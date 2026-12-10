@@ -1,0 +1,8 @@
+sort_order,component,y1_value,y2_value,pct_change,log_points
+1,"Net revenue, all buyers (GBP)",9320662.11,9533635.06,2.28,2.26
+2,"Net revenue, unidentified buyers (GBP)",1280214.56,1569392.64,22.59,20.37
+3,"Net revenue, identified customers (GBP)",8040447.55,7964242.42,-0.95,-0.95
+4,  driver: active customers,4255,4295,0.94,0.94
+5,  driver: orders per customer,4.318,4.131,-4.33,-4.42
+6,  driver: net revenue per order (GBP),437.65,448.89,2.57,2.54
+7,"Orders, identified customers",18372,17742,-3.43,-3.49

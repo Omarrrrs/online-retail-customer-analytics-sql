@@ -1,0 +1,14 @@
+country_label,region,gross_sales,cancellation_value,cancellation_rate_pct,identified_customers
+Norway,Other Europe,56322.5,20866.59,37.05,13
+Spain,EU (2011 members),108156.06,17292.8,15.99,38
+Portugal,EU (2011 members),56234.41,4866.72,8.65,23
+France,EU (2011 members),350597.45,28725.65,8.19,94
+Ireland,EU (2011 members),657510.63,48845.63,7.43,3
+Denmark,EU (2011 members),68580.69,4121.1,6.01,12
+Sweden,EU (2011 members),91903.72,4094.3,4.45,19
+United Kingdom,United Kingdom,17128824.08,679571.45,3.97,5399
+Belgium,EU (2011 members),65407.32,2178.93,3.33,29
+Germany,EU (2011 members),425448.14,12985.1,3.05,107
+Australia,Rest of world,169350.96,2839.04,1.68,15
+Switzerland,Other Europe,100707.89,1282.53,1.27,22
+Netherlands,EU (2011 members),554039.74,5689.01,1.03,22

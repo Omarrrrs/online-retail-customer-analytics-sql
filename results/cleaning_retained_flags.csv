@@ -1,0 +1,6 @@
+flag,rows_flagged,value_flagged,pct_of_net_value
+F01 exact duplicate copies kept as genuine basket lines,11801,54238.16,0.281
+"F02 missing Customer ID (kept for revenue, excluded from customer analyses)",229041,2970183.46,15.375
+F03 country Unspecified or European Community,816,11015.82,0.057
+"F04 non-merchandise but customer-facing lines (postage, manual, discount)",5336,376191.74,1.947
+F05 manual credit re-billed within 1 day to another or no Customer ID (value = effect on identified customers),207,-127081.46,-0.658

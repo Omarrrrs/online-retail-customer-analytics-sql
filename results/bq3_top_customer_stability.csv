@@ -1,0 +1,7 @@
+metric,customers,pct,net_revenue
+Y1 top-10% customers,426,,4824291.05
+... of which bought again in Y2,399,93.66,3990400.15
+... of which still in the Y2 top 10%,255,59.86,3705831.23
+Y2 revenue of Y1 top-10% customers as % of their Y1 revenue,,82.71,
+Y2 top-10% customers,430,,4759529.93
+... of which new in Y2 (first order Dec 2010 or later),48,11.16,381382.3

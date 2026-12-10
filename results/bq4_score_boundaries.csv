@@ -1,0 +1,16 @@
+measure,score,customers,min_value,max_value
+F (orders),1,1616,1,1
+F (orders),2,946,2,2
+F (orders),3,1147,3,4
+F (orders),4,1188,5,9
+F (orders),5,971,10,394
+"M (net revenue, GBP)",1,1173,-5795.87,270.79
+"M (net revenue, GBP)",2,1174,270.92,593.89
+"M (net revenue, GBP)",3,1173,594.0,1186.09
+"M (net revenue, GBP)",4,1174,1186.18,2848.23
+"M (net revenue, GBP)",5,1174,2849.83,570380.61
+R (days since last order),1,1181,410,739
+R (days since last order),2,1170,188,409
+R (days since last order),3,1191,59,187
+R (days since last order),4,1173,20,58
+R (days since last order),5,1153,1,19

@@ -1,0 +1,11 @@
+rule,rows_removed,value_removed,rows_removed_with_customer_id,rows_remaining,value_remaining
+R00 raw rows loaded,,,,1067371,19287250.57
+R01 sheet-overlap duplicate,22523,377488.45,14803,1044848,18909762.12
+R02 bad-debt adjustment (A invoice),6,-147614.08,0,1044842,19057376.2
+"R03 stock adjustment (negative quantity, not a cancellation)",3393,0.0,0,1041449,19057376.2
+R04 zero unit price,2631,0.0,70,1038818,19057376.2
+R05 fees and financial charges,152,-264936.18,53,1038666,19322312.38
+"R06 internal adjustments, samples and tests",186,1768.94,78,1038480,19320543.44
+R07 gift vouchers,78,1686.61,0,1038402,19318856.83
+R08 cancellation with positive quantity,1,373.57,0,1038401,19318483.26
+R09 order-entry error pair,8,0.0,8,1038393,19318483.26

@@ -1,0 +1,22 @@
+check_id,check_name,rows_affected,value_affected,pct_of_raw_rows
+P01,Rows in raw file,1067371,19287250.57,100.0
+P02,"Sheet-overlap rows (Year 2010-2011 sheet, dated 2010-12-01..09)",22523,377488.45,2.11
+P03,Missing Customer ID,243007,2638958.18,22.767
+P04,Cancellation lines (Invoice starts with C),19494,-1526667.86,1.826
+P05,Bad-debt adjustment lines (Invoice starts with A),6,-147614.08,0.001
+P06,Negative quantity on a non-cancellation invoice,3457,0.0,0.324
+P07,Zero price with positive quantity,2745,0.0,0.257
+P08,Negative price,5,-158676.14,0.0
+P09,"Non-merchandise stock codes (postage, manual, fees, tests, vouchers...)",5913,-96374.46,0.554
+P10,Exact duplicate rows within a sheet (extra copies),11812,54228.42,1.107
+P11,Stock codes stored in lower case (case variants of another code),3472,57334.95,0.325
+P12,Missing Description,4382,0.0,0.411
+P13,Description stored as a number,4,0.0,0.0
+P14,"Lines with |quantity| >= 10,000",15,17029.6,0.001
+P15,Country = Unspecified or European Community,817,10979.07,0.077
+P16,"Customer IDs linked to more than one country (customers, not rows)",13,,0.001
+P17,"Invoices with more than one timestamp (invoices, not rows)",83,,0.008
+P18,"Invoices with more than one Customer ID or Country (invoices, not rows)",0,,0.0
+P19,"Stock codes with more than one Description (codes, not rows)",1210,,0.113
+P20,Rows outside 07:00-20:59 local time,42,-502.3,0.004
+P21,"Stock codes written in more than one letter case (codes, not rows)",174,,0.016

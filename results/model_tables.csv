@@ -1,0 +1,9 @@
+table_name,grain,n_rows
+fact_sales_line,one clean invoice line,1038393
+fact_order,one invoice (sale order or cancellation note),48092
+fact_order (sale orders),one sale invoice,39984
+fact_order (cancellation notes),one C invoice,8108
+dim_customer,"one identified customer, plus one unknown member (-1)",5922
+dim_product,one normalised stock code,4743
+dim_country,one country name as recorded,43
+dim_date,"one calendar day, 2009-12-01 to 2011-12-31",761

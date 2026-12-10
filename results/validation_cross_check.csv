@@ -1,0 +1,32 @@
+metric,sql_value,pandas_value,abs_diff,match
+clean rows,1038393,1038393.0,0.0,yes
+"net revenue, all data (GBP)",19318483.26,19318483.257,0.003,yes
+net revenue Y1 (GBP),9320662.11,9320662.114,0.004,yes
+net revenue Y2 (GBP),9533635.06,9533635.063,0.003,yes
+"sale invoices, all data",39984,39984.0,0.0,yes
+identified customers with >= 1 order,5868,5868.0,0.0,yes
+"identified customers, any clean line",5921.0,5921.0,0.0,yes
+net revenue 2010-11 (GBP),1422588.58,1422588.582,0.002,yes
+net revenue 2011-04 (GBP),493546.14,493546.141,0.001,yes
+net revenue 2011-11 (GBP),1479884.13,1479884.13,0.0,yes
+"month-1 retention, cohort 2010-01 (%)",21.41,21.409214,0.000786,yes
+"month-1 retention, cohort 2010-06 (%)",17.41,17.407407,0.002593,yes
+"month-1 retention, cohort 2011-03 (%)",18.44,18.435754,0.004246,yes
+Y1 -> Y2 customer retention (%),63.69,63.689777,0.000223,yes
+top 10% customers share of Y2 identified revenue (%),59.68,59.676836,0.003164,yes
+top 20% customers share of Y2 identified revenue (%),73.44,73.440644,0.000644,yes
+"Gini, Y2 customers with positive revenue",0.701,0.701445,0.000445,yes
+cancellation rate Y2 (% of gross sales),3.56,3.564522,0.004522,yes
+merchandise cancellation rate Y2 (%),2.38,2.383846,0.003846,yes
+RFM segment size: 1 Champions,1391,1391.0,0.0,yes
+RFM segment size: 2 Loyal,1204,1204.0,0.0,yes
+RFM segment size: 3 New and promising,498,498.0,0.0,yes
+RFM segment size: 4 Needs attention,424,424.0,0.0,yes
+RFM segment size: 5 At risk,711,711.0,0.0,yes
+RFM segment size: 6 Hibernating,681,681.0,0.0,yes
+RFM segment size: 7 Lost,959,959.0,0.0,yes
+RFM Champions share of identified net revenue (%),69.73,69.733446,0.003446,yes
+UK Y1 -> Y2 retention (%),63.26,63.261146,0.001146,yes
+international Y1 -> Y2 retention (%),69.02,69.018405,0.001595,yes
+UK vs international retention z statistic,2.077,2.077221,0.000221,yes
+UK vs international retention two-sided p-value,,0.037781,,pandas only

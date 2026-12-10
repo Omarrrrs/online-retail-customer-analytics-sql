@@ -1,0 +1,5 @@
+analysis_year,entity,n_entities,net_revenue,pct_of_all_net_revenue,top_1pct_share,top_10pct_share,top_20pct_share,top_10_entities_share,bottom_50pct_share,gini_positive_only
+Y1 (Dec 2009 - Nov 2010),customers,4255,8113896.93,87.05,28.34,59.46,73.19,16.42,7.92,0.698
+Y2 (Dec 2010 - Nov 2011),customers,4295,7975506.47,83.66,29.7,59.68,73.44,16.56,8.23,0.701
+Y1 (Dec 2009 - Nov 2010),products,4073,9188816.51,98.59,17.6,59.71,77.18,7.92,4.65,0.736
+Y2 (Dec 2010 - Nov 2011),products,3797,9312582.84,97.68,17.21,60.32,77.84,8.09,4.21,0.744

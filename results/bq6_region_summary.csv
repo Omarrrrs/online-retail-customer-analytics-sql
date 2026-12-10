@@ -1,0 +1,6 @@
+region,net_revenue_y2,pct_of_net_revenue_y2,revenue_growth_y1_to_y2_pct,customers_y2,net_revenue_per_customer_y2,orders_per_customer_y2,net_revenue_per_order_y2,customers_y1,retained_in_y2,retention_pct,retention_ci95_low,retention_ci95_high
+United Kingdom,8018626.07,84.11,0.09,3884,1670.07,4.1,407.24,3925,2483,63.26,61.74,64.76
+EU (2011 members),1186635.04,12.45,1.45,331,3543.69,4.78,741.91,254,185,72.83,67.05,77.93
+Rest of world,210883.73,2.21,202.86,35,5733.35,3.03,1893.09,41,17,41.46,27.76,56.63
+Other Europe,112740.43,1.18,73.59,41,2748.22,2.9,946.87,31,23,74.19,56.75,86.3
+Unknown,4749.79,0.05,-4.51,4,666.77,2.0,333.38,4,2,50.0,15.0,85.0

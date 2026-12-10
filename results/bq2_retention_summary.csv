@@ -1,0 +1,14 @@
+metric,population,base_customers,customers_meeting,value_pct
+Month-1 retention (size-weighted),Y1 cohorts (Jan-Nov 2010),3301,667,20.21
+Month-1 retention (size-weighted),Y2 cohorts (Dec 2010-Nov 2011),1394,323,23.17
+Month-12 retention (size-weighted),Y1 cohorts (Jan-Nov 2010),3301,609,18.45
+Month-3 retention (size-weighted),Y1 cohorts (Jan-Nov 2010),3301,696,21.08
+Month-3 retention (size-weighted),Y2 cohorts (Dec 2010-Nov 2011),984,204,20.73
+Month-6 retention (size-weighted),Y1 cohorts (Jan-Nov 2010),3301,610,18.48
+Month-6 retention (size-weighted),Y2 cohorts (Dec 2010-Nov 2011),667,119,17.84
+Net revenue retention Y1 -> Y2 (Y2 revenue of Y1 customers / their Y1 revenue),customers active in Y1,4255,,80.93
+Repeat purchase within 365 days,Y1 cohorts (Jan-Nov 2010),3301,2306,69.86
+Repeat purchase within 90 days,Y1 cohorts (Jan-Nov 2010),3301,1361,41.23
+Repeat purchase within 90 days,Y2 cohorts (Dec 2010-Nov 2011),1016,416,40.94
+Share of Y2 identified net revenue from customers already active in Y1,customers active in Y2 (Dec 2010 - Nov 2011),4295,2710,82.47
+Y1 -> Y2 customer retention,customers active in Y1 (Dec 2009 - Nov 2010),4255,2710,63.69

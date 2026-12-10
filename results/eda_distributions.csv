@@ -1,0 +1,7 @@
+measure,population,n,mean,min,p10,p25,median,p75,p90,p99,max
+lines per order,all sale orders,39984,25.5,1.0,2.0,6.0,15.0,29.0,52.0,198.0,1113.0
+"net revenue per customer, full period (GBP)",identified customers with >= 1 order,5868,2798.26,-5795.87,157.63,333.56,842.74,2179.76,5263.69,26626.8,570380.61
+order value (GBP),identified customers,36890,464.38,0.38,83.96,159.6,303.84,480.0,836.75,3599.4,44051.6
+order value (GBP),unidentified buyers,3094,990.09,0.19,4.95,15.15,221.27,1336.1,2455.63,7483.83,52940.94
+unit price (GBP),merchandise sale lines,1015085,3.33,0.0,0.65,1.25,2.1,4.13,7.62,16.95,1157.15
+units per merchandise line,all sale lines,1015085,10.9,1.0,1.0,1.0,3.0,12.0,24.0,100.0,19152.0

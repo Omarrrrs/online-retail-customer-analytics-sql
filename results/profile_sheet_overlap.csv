@@ -1,0 +1,3 @@
+source_sheet,overlap_window,rows_in_window,invoices_in_window,value_in_window,rows_identical_in_other_sheet
+Year 2009-2010,2010-12-01 to 2010-12-09,22523,1088,377488.45,22523
+Year 2010-2011,2010-12-01 to 2010-12-09,22523,1088,377488.45,22523

@@ -1,0 +1,21 @@
+check_id,check_name,expected,actual,passed
+C01,staging rows = raw rows,1067371,1067371,1
+C02,staging value = raw value (GBP),19287250.57,19287250.57,1
+C03,clean rows + excluded rows = staging rows,1067371,1067371,1
+C04,clean value + excluded value = staging value (GBP),19287250.57,19287250.57,1
+C05,fact_sales_line rows = clean rows (joins neither drop nor fan out),1038393,1038393,1
+C06,fact_sales_line value = clean value (GBP),19318483.26,19318483.26,1
+C07,fact_order rows = distinct clean invoices,48092,48092,1
+C08,fact_order value = fact_sales_line value (GBP),19318483.26,19318483.26,1
+C09,fact lines without a customer dimension row,0,0,1
+C10,fact lines without a product dimension row,0,0,1
+C11,fact lines without a country dimension row,0,0,1
+C12,fact lines without a date dimension row,0,0,1
+C13,duplicate keys in dim_customer,0,0,1
+C14,duplicate stock codes in dim_product,0,0,1
+C15,"invoices with more than one customer, country or type",0,0,1
+C16,sale lines with quantity <= 0 or cancellation lines with quantity >= 0,0,0,1
+C17,lines with unit price <= 0,0,0,1
+C18,lines dated outside 2009-12-01 .. 2011-12-09,0,0,1
+C19,sheet-overlap rows remaining in clean data,0,0,1
+C20,audit trail: final rows_remaining = fact rows,1038393,1038393,1

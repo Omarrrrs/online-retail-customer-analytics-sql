@@ -1,0 +1,15 @@
+column_name,storage_type,n_values,pct_of_rows,n_distinct,min_value,max_value
+country,text,1067371,100.0,43,Australia,West Indies
+customer_id,integer,824364,77.233,5942,12346,18287
+customer_id,null,243007,22.767,0,,
+description,integer,4,0.0,4,20713,22719
+description,null,4382,0.411,0,,
+description,text,1062985,99.589,5694,  DOORMAT UNION JACK GUNS AND ROSES,wrongly sold sets
+invoice,integer,1047871,98.173,45330,489434,581587
+invoice,text,19500,1.827,8298,A506401,C581569
+invoice_date,text,1067371,100.0,47635,2009-12-01 07:45:00,2011-12-09 12:50:00
+price,integer,10024,0.939,129,0,38970
+price,real,1057347,99.061,2678,-53594.36,25111.09
+quantity,integer,1067371,100.0,1057,-80995,80995
+stock_code,integer,932385,87.353,3590,10002,90208
+stock_code,text,134986,12.647,1715,10002R,m

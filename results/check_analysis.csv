@@ -1,0 +1,16 @@
+check_id,check_name,expected,actual,passed
+A01,BQ1 sum of monthly net revenue = fact total (GBP),19318483.26,19318483.25,1
+A02,"BQ1 identified + unidentified = net revenue, every month (months failing)",0,0,1
+A03,BQ1 decomposition Y2 net revenue = fact Y2 total (GBP),9533635.06,9533635.06,1
+A04,"BQ1 log-point drivers add up to identified revenue change (x100, rounded)",-1.0,-1.0,1
+A05,"BQ1 revenue bridge total = net revenue, all periods (GBP)",19318483.26,19318483.25,1
+A06,BQ2 month-0 retention is 100% for every cohort (cohorts failing),0,0,1
+A07,BQ2 cohort sizes sum to customers first seen by 2011-11,5840,5840,1
+A08,BQ2 Y2 revenue by origin = BQ3 Y2 identified customer revenue (GBP),7975506.47,7975506.47,1
+A09,BQ3 Pareto curve reaches 100% at 100% of customers (periods failing),0,0,1
+A10,BQ4 RFM customers = identified customers with >= 1 order,5868,5868,1
+A11,BQ4 segment customers sum to RFM customers,5868,5868,1
+A12,"BQ4 segment revenue = identified net revenue of buyers, full period (GBP)",16420197.63,16420197.61,1
+A13,"BQ5 gross sales - cancellations = net revenue, Y2 (GBP)",9533635.06,9533635.06,1
+A14,BQ6 region revenue sums to Y2 net revenue (GBP),9533635.06,9533635.06,1
+A15,BQ6 UK + international + unknown Y1 customers = BQ2 Y1 base,4255,4255,1

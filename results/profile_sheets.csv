@@ -1,0 +1,3 @@
+source_sheet,rows_loaded,first_invoice_ts,last_invoice_ts,distinct_invoices,distinct_customer_ids,distinct_stock_codes_raw,distinct_countries
+Year 2009-2010,525461,2009-12-01 07:45:00,2010-12-09 20:01:00,28816,4383,4632,40
+Year 2010-2011,541910,2010-12-01 08:26:00,2011-12-09 12:50:00,25900,4372,4070,38

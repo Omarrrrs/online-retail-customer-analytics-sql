@@ -1,0 +1,8 @@
+segment,customers,pct_customers,net_revenue,pct_net_revenue,avg_recency_days,avg_orders,avg_net_revenue,customers_top_m_quintile,customers_non_positive_m,recommended_action,crm_priority
+1 Champions,1391,23.7,11450369.71,69.73,20.0,16.3,8231.75,829,0,"Protect: named account contact, early access to new ranges; avoid blanket discounts",High
+2 Loyal,1204,20.52,2511933.86,15.3,77.0,5.7,2086.32,235,2,"Grow: cross-sell adjacent ranges, volume-tier offers",Medium
+3 New and promising,498,8.49,251412.33,1.53,28.0,1.5,504.84,4,2,Convert: second-order journey within 30-60 days of first order,High
+4 Needs attention,424,7.23,220296.45,1.34,107.0,1.4,519.57,4,7,Re-engage: personalised range reminder before they lapse,Medium
+5 At risk,711,12.12,1314058.41,8.0,360.0,5.4,1848.18,88,4,"Win back first: personal outreach, starting with the highest M scores",High
+6 Hibernating,681,11.61,294994.0,1.8,316.0,1.4,433.18,5,5,Low-cost automated reactivation; include in the Sep-Nov seasonal campaign,Low
+7 Lost,959,16.34,377132.85,2.3,553.0,1.3,393.26,9,19,Deprioritise: low-cost seasonal mailing only,Low

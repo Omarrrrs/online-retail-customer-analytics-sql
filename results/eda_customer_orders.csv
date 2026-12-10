@@ -1,0 +1,6 @@
+order_band,customers,pct_customers,net_revenue,pct_net_revenue
+1 order,1616,27.54,530740.5,3.23
+2 orders,946,16.12,613095.13,3.73
+3-4 orders,1147,19.55,1293007.6,7.87
+5-9 orders,1188,20.25,2785453.84,16.96
+10+ orders,971,16.55,11197900.55,68.2

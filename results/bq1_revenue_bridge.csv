@@ -1,0 +1,19 @@
+analysis_year,step,bridge_item,value_gbp
+Dec 2011 (partial),1,Gross merchandise sales,447023.67
+Dec 2011 (partial),2,+ Postage and carriage charged,22855.98
+Dec 2011 (partial),3,+ Manual charges and discounts on orders,438.1
+Dec 2011 (partial),4,- Cancelled merchandise,-5657.16
+Dec 2011 (partial),5,"- Cancelled manual, postage and discount lines",-474.51
+Dec 2011 (partial),6,= Net revenue,464186.08
+Y1 (Dec 2009 - Nov 2010),1,Gross merchandise sales,9429521.39
+Y1 (Dec 2009 - Nov 2010),2,+ Postage and carriage charged,157542.88
+Y1 (Dec 2009 - Nov 2010),3,+ Manual charges and discounts on orders,250961.51
+Y1 (Dec 2009 - Nov 2010),4,- Cancelled merchandise,-240968.76
+Y1 (Dec 2009 - Nov 2010),5,"- Cancelled manual, postage and discount lines",-276394.91
+Y1 (Dec 2009 - Nov 2010),6,= Net revenue,9320662.11
+Y2 (Dec 2010 - Nov 2011),1,Gross merchandise sales,9539786.19
+Y2 (Dec 2010 - Nov 2011),2,+ Postage and carriage charged,268563.67
+Y2 (Dec 2010 - Nov 2011),3,+ Manual charges and discounts on orders,77674.72
+Y2 (Dec 2010 - Nov 2011),4,- Cancelled merchandise,-227413.82
+Y2 (Dec 2010 - Nov 2011),5,"- Cancelled manual, postage and discount lines",-124975.7
+Y2 (Dec 2010 - Nov 2011),6,= Net revenue,9533635.06

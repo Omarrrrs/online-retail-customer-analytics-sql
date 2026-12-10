@@ -1,0 +1,7 @@
+metric,value,pct
+identified customers with at least one cancellation,2552,
+share of identified cancellation value from the top 1% of these customers,,46.23
+share of identified cancellation value from the top 10% of these customers,,80.45
+share of identified cancellation value from the top 10 customers,,28.36
+cancellation rate of the top 10 cancelling customers (cancelled / their gross sales),,17.65
+median cancellation rate of cancelling customers with gross sales > 0,,2.19
