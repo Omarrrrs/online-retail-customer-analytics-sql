@@ -1,0 +1,25 @@
+# Source data and local databases (rebuilt by `python run_all.py`; see data/README.md)
+data/raw/
+data/interim/
+*.db
+*.sqlite
+*.xlsx
+*.part
+
+# Python and tooling
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+
+# Operating system
+.DS_Store
+
+# Private workspace material (never published)
+[Cc][Ll][Aa][Uu][Dd][Ee].md
+[Cc][Ll][Aa][Uu][Dd][Ee].local.md
+.[Cc][Ll][Aa][Uu][Dd][Ee]/
+_private/
